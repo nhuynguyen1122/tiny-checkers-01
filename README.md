@@ -14,4 +14,4 @@ python3.13 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=mc&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=rvn8den4&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
